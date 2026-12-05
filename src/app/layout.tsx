@@ -6,6 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Sina Tajbaksh | Luxury Real Estate · Concept A",
+  icons: {icon: "/st-monogram.svg"},
   description: "Distinctive Canadian residences and a considered approach to buying and selling.",
 };
 

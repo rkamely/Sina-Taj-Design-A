@@ -1,7 +1,11 @@
+import type {MouseEventHandler} from "react";
 import Image, {getImageProps} from "next/image";
 
-export function Wordmark() {
-  return <a className="wordmark" href="#top" aria-label="Alder and Vale home"><span>ALDER <i>&amp;</i> VALE</span><small>REAL ESTATE</small></a>;
+export function Wordmark({onClick}: {onClick?: MouseEventHandler<HTMLAnchorElement>}) {
+  return <a className="wordmark" href="#top" aria-label="Sina Tajbaksh home" onClick={onClick}>
+    <span className="wordmark-mark" aria-hidden="true"/>
+    <span className="wordmark-type">Sina Tajbaksh<small>Real Estate</small></span>
+  </a>;
 }
 
 export function Photo({image, alt, sizes}: {image:string; alt:string; sizes:string}) {

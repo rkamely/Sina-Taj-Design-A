@@ -22,10 +22,10 @@ img{object-fit:cover}
 .skip:focus{transform:none}
 .header{position:fixed;z-index:10;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:26px;height:86px;padding-inline:var(--gutter);color:white;transition:background .3s,color .3s;border-bottom:1px solid #fff3}
 .header.scrolled{color:var(--ink);background:var(--ivory);border-color:#17181625}
-.wordmark{display:inline-flex;flex-direction:column;align-items:center;gap:1px;white-space:nowrap;line-height:1;color:inherit;width:max-content}
-.wordmark>span{font:500 1.65rem/.97 var(--serif);letter-spacing:.08em}
-.wordmark i{color:var(--gold);font-weight:500}
-.wordmark small{font-size:.57rem;letter-spacing:.31em;margin-top:6px}
+.wordmark{display:inline-flex;align-items:center;gap:11px;white-space:nowrap;line-height:1;color:inherit;width:max-content}
+.wordmark-mark{flex:none;width:43px;height:43px;background:url("/st-monogram.svg") center/contain no-repeat}
+.wordmark-type{display:flex;flex-direction:column;gap:5px;font:500 1.53rem/.98 var(--serif);letter-spacing:.065em;text-transform:uppercase}
+.wordmark small{font:650 .59rem/1 var(--sans);letter-spacing:.29em}
 .desktop-nav,.header-actions,.footer nav{display:flex;align-items:center;gap:clamp(14px,2.1vw,32px)}
 .desktop-nav a,.header-contact{font-size:.84rem;font-weight:550;white-space:nowrap}
 .desktop-nav a,.text-link,.footer a{transition:color .22s}
@@ -130,7 +130,8 @@ img{object-fit:cover}
 @media(max-width:700px){
   :root{--gutter:20px}
   .header{height:66px;gap:12px}
-  .wordmark>span{font-size:1.35rem}
+  .wordmark-type{font-size:1.23rem}
+  .wordmark-mark{width:37px;height:37px}
   .header-contact{display:none}
   .menu-panel nav{grid-template-columns:1fr}
   .hero{min-height:100svh;align-items:end}
