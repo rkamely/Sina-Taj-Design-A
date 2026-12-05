@@ -73,7 +73,7 @@ function Footer() {
   return <footer className="footer"><div className="wrap">
     <div className="section-rule" />
     <div className="footer-main" data-reveal><Wordmark /><nav aria-label="Footer navigation">{navigation.filter(([label])=>["Properties","Neighbourhoods","About","Contact"].includes(label)).map(([label,href])=><a href={href} key={label}>{label}</a>)}</nav><a href="mailto:hello@alderandvale.example">hello@alderandvale.example</a></div>
-    <div className="footer-base"><span>© 2026 Alder &amp; Vale · Concept A</span><a href="#top">Back to top</a></div>
+    <div className="footer-base"><span>Concept A · Prepared for Sina Tajbaksh</span><a href="#top">Back to top</a></div>
   </div></footer>;
 }
 
